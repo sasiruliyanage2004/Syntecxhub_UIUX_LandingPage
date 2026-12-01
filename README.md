@@ -18,8 +18,7 @@ A clean, responsive, dark-mode SaaS landing page designed in Figma for **Nova.ai
 
 ## 📁 Repository Contents
 - `Desktop_Nova_ai.png` — Desktop Landing Page (`1440px` @ 2x)
-- `Mobile_Nova_ai.png` / `Mobile_Nova_ai.jpg` — Mobile Responsive Landing Page (`390px` @ 2x)
-- `Mobile_Nova_ai.svg` — Editable vector source for mobile layout
+- `Mobile_Nova_ai.png` — Mobile Responsive Landing Page (`390px` @ 2x)
 - `/assets` — Exported SVG logos & UI icons for developer handoff
 
 ## 🖼️ Design Previews
