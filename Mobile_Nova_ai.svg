@@ -1,0 +1,320 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="2680" viewBox="0 0 390 2680" fill="none">
+  <defs>
+    <linearGradient id="primaryBtn" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#4F46E5"/>
+    </linearGradient>
+    <linearGradient id="ctaBannerBg" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#1E1B4B"/>
+      <stop offset="55%" stop-color="#141833"/>
+      <stop offset="100%" stop-color="#0F1422"/>
+    </linearGradient>
+    <linearGradient id="chartLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="chartArea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0.0"/>
+    </linearGradient>
+    <radialGradient id="heroGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.22"/>
+      <stop offset="65%" stop-color="#4F46E5" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#0B0F18" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="dashGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#0B0F18" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Main Canvas Background -->
+  <rect id="Background" width="390" height="2680" fill="#0B0F18"/>
+
+  <!-- Ambient Glows -->
+  <ellipse cx="195" cy="185" rx="220" ry="150" fill="url(#heroGlow)"/>
+  <ellipse cx="195" cy="590" rx="210" ry="170" fill="url(#dashGlow)"/>
+
+  <!-- 1. MOBILE NAVBAR -->
+  <g id="Navbar">
+    <rect x="0" y="0" width="390" height="64" fill="#0B0F18" fill-opacity="0.92"/>
+    <line x1="0" y1="64" x2="390" y2="64" stroke="#1E293B" stroke-width="1"/>
+    <!-- Brand Sparkle + Text -->
+    <g id="Logo" transform="translate(20, 22)">
+      <path d="M10 0L12.5 7.5L20 10L12.5 12.5L10 20L7.5 12.5L0 10L7.5 7.5L10 0Z" fill="#FFFFFF"/>
+      <text x="27" y="15" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" letter-spacing="-0.3">nova.ai</text>
+    </g>
+    <!-- Nav CTA -->
+    <g id="Nav-Button">
+      <rect x="234" y="16" width="96" height="32" rx="8" fill="url(#primaryBtn)"/>
+      <text x="282" y="36" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#FFFFFF" text-anchor="middle">Get started</text>
+    </g>
+    <!-- Hamburger Icon -->
+    <g id="Menu-Icon" transform="translate(346, 24)">
+      <rect x="0" y="0" width="22" height="2" rx="1" fill="#94A3B8"/>
+      <rect x="0" y="7" width="22" height="2" rx="1" fill="#94A3B8"/>
+      <rect x="6" y="14" width="16" height="2" rx="1" fill="#94A3B8"/>
+    </g>
+  </g>
+
+  <!-- 2. HERO SECTION -->
+  <g id="Hero-Section">
+    <!-- Announcement Pill -->
+    <g id="Announcement-Badge">
+      <rect x="64" y="88" width="262" height="28" rx="14" fill="#111827" stroke="#263147" stroke-width="1"/>
+      <rect x="72" y="94" width="32" height="16" rx="8" fill="#6366F1" fill-opacity="0.22"/>
+      <text x="88" y="105" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9" font-weight="700" fill="#A5B4FC" text-anchor="middle">NEW</text>
+      <text x="112" y="106" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="500" fill="#CBD5E1">Meet Nova 2.0: Less busywork  →</text>
+    </g>
+
+    <!-- Main Headline -->
+    <text x="195" y="158" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="34" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="-0.8">Your next big idea.</text>
+    <text x="195" y="198" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="34" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="-0.8">Already in motion.</text>
+
+    <!-- Sub-headline -->
+    <text x="195" y="230" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" fill="#94A3B8" text-anchor="middle">Turn scattered work into extraordinary</text>
+    <text x="195" y="250" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" fill="#94A3B8" text-anchor="middle">outcomes. Nova brings your knowledge,</text>
+    <text x="195" y="270" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" fill="#94A3B8" text-anchor="middle">workflows, and AI into one workspace.</text>
+
+    <!-- Stacked Primary & Secondary CTA Buttons -->
+    <g id="Hero-CTA-Buttons">
+      <rect x="20" y="294" width="350" height="44" rx="10" fill="url(#primaryBtn)"/>
+      <text x="195" y="321" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle">Start building for free  →</text>
+
+      <rect x="20" y="348" width="350" height="44" rx="10" fill="#111827" stroke="#1E293B" stroke-width="1"/>
+      <text x="195" y="375" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="500" fill="#E2E8F0" text-anchor="middle">▶  Watch the demo</text>
+    </g>
+
+    <text x="195" y="414" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="400" fill="#64748B" text-anchor="middle">No credit card required · Set up in 2 minutes</text>
+  </g>
+
+  <!-- 3. MOBILE DASHBOARD PREVIEW -->
+  <g id="Dashboard-Mockup">
+    <rect x="20" y="438" width="350" height="278" rx="14" fill="#111623" stroke="#263147" stroke-width="1"/>
+    <!-- Window Chrome -->
+    <rect x="20" y="438" width="350" height="30" rx="14" fill="#0E1320"/>
+    <rect x="20" y="454" width="350" height="14" fill="#0E1320"/>
+    <line x1="20" y1="468" x2="370" y2="468" stroke="#1E293B" stroke-width="1"/>
+    <circle cx="36" cy="453" r="3.5" fill="#334155"/>
+    <circle cx="48" cy="453" r="3.5" fill="#334155"/>
+    <circle cx="60" cy="453" r="3.5" fill="#334155"/>
+    <text x="195" y="457" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="500" fill="#64748B" text-anchor="middle">nova.ai / workspace</text>
+
+    <!-- Greeting -->
+    <text x="34" y="492" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Good morning, Alex</text>
+    <text x="34" y="507" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="400" fill="#64748B">Here is how your team is moving work forward.</text>
+
+    <!-- 3 KPI Mini Cards -->
+    <g id="KPI-Cards">
+      <rect x="34" y="520" width="102" height="52" rx="8" fill="#0D121D" stroke="#1E293B" stroke-width="1"/>
+      <text x="42" y="536" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9" font-weight="500" fill="#64748B">Hours saved</text>
+      <text x="42" y="558" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">128.5</text>
+      <text x="92" y="558" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9" font-weight="600" fill="#34D399">+14%</text>
+
+      <rect x="144" y="520" width="102" height="52" rx="8" fill="#0D121D" stroke="#1E293B" stroke-width="1"/>
+      <text x="152" y="536" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9" font-weight="500" fill="#64748B">Tasks automated</text>
+      <text x="152" y="558" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">1,842</text>
+      <text x="202" y="558" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9" font-weight="600" fill="#34D399">+22%</text>
+
+      <rect x="254" y="520" width="102" height="52" rx="8" fill="#0D121D" stroke="#1E293B" stroke-width="1"/>
+      <text x="262" y="536" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9" font-weight="500" fill="#64748B">Alignment</text>
+      <text x="262" y="558" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">94.2%</text>
+      <text x="315" y="558" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9" font-weight="600" fill="#34D399">+5%</text>
+    </g>
+
+    <!-- Chart Card -->
+    <g id="Productivity-Chart">
+      <rect x="34" y="582" width="322" height="120" rx="10" fill="#0D121D" stroke="#1E293B" stroke-width="1"/>
+      <text x="46" y="601" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="600" fill="#E2E8F0">Productivity overview</text>
+      <rect x="278" y="590" width="66" height="16" rx="4" fill="#6366F1" fill-opacity="0.16"/>
+      <text x="311" y="601" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="8" font-weight="600" fill="#A5B4FC" text-anchor="middle">Last 7 days</text>
+
+      <!-- Grid Lines -->
+      <line x1="46" y1="622" x2="344" y2="622" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 3"/>
+      <line x1="46" y1="646" x2="344" y2="646" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 3"/>
+      <line x1="46" y1="670" x2="344" y2="670" stroke="#1E293B" stroke-width="1"/>
+
+      <!-- Area + Line -->
+      <path d="M46 664 L90 656 L132 642 L176 648 L220 630 L262 634 L304 618 L342 612 L342 670 L46 670 Z" fill="url(#chartArea)"/>
+      <path d="M46 664 L90 656 L132 642 L176 648 L220 630 L262 634 L304 618 L342 612" stroke="url(#chartLine)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <circle cx="342" cy="612" r="4" fill="#38BDF8"/>
+      <circle cx="342" cy="612" r="7" fill="#38BDF8" fill-opacity="0.25"/>
+
+      <!-- Ticks -->
+      <text x="48" y="688" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="8" fill="#64748B">Mon</text>
+      <text x="102" y="688" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="8" fill="#64748B">Tue</text>
+      <text x="158" y="688" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="8" fill="#64748B">Wed</text>
+      <text x="215" y="688" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="8" fill="#64748B">Thu</text>
+      <text x="272" y="688" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="8" fill="#64748B">Fri</text>
+      <text x="328" y="688" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="8" fill="#64748B">Sun</text>
+    </g>
+  </g>
+
+  <!-- 4. TRUSTED LOGOS -->
+  <g id="Social-Proof-Logos">
+    <text x="195" y="756" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="600" fill="#64748B" text-anchor="middle" letter-spacing="0.8">BUILT FOR TEAMS BUILDING WHAT'S NEXT</text>
+    <text x="72" y="790" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#94A3B8" text-anchor="middle">Layers</text>
+    <text x="195" y="790" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#94A3B8" text-anchor="middle">Sisyphus</text>
+    <text x="318" y="790" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#94A3B8" text-anchor="middle">Circooles</text>
+    <text x="132" y="822" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#94A3B8" text-anchor="middle">Quotient</text>
+    <text x="258" y="822" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#94A3B8" text-anchor="middle">Catalog</text>
+  </g>
+
+  <!-- 5. FEATURES SECTION (SINGLE-COLUMN BENTO STACK) -->
+  <g id="Features-Section">
+    <text x="20" y="876" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#818CF8" letter-spacing="1.2">LESS FRICTION, MORE FLOW</text>
+    <text x="20" y="910" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#FFFFFF" letter-spacing="-0.6">Big ambitions.</text>
+    <text x="20" y="942" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#FFFFFF" letter-spacing="-0.6">Unfair advantage.</text>
+    <text x="20" y="968" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="400" fill="#94A3B8">Your ideas deserve more than another tool.</text>
+    <text x="20" y="986" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="400" fill="#94A3B8">Meet the AI workspace that connects the dots.</text>
+
+    <!-- Card 1: Intelligence -->
+    <g id="Feature-Card-1">
+      <rect x="20" y="1012" width="350" height="196" rx="14" fill="#111623" stroke="#1E293B" stroke-width="1"/>
+      <text x="38" y="1036" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9" font-weight="700" fill="#818CF8" letter-spacing="1">01 · INTELLIGENCE</text>
+      <text x="38" y="1060" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF">Not just AI. Your AI.</text>
+      <text x="38" y="1080" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="400" fill="#94A3B8">An always-on partner that knows your work.</text>
+      <!-- Mini Widget -->
+      <rect x="38" y="1096" width="314" height="94" rx="10" fill="#0B0F18" stroke="#1E293B" stroke-width="1"/>
+      <text x="50" y="1116" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" fill="#CBD5E1">What should we focus on for next launch?</text>
+      <text x="50" y="1136" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#818CF8">✦ Nova</text>
+      <text x="50" y="1152" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" fill="#94A3B8">Based on your roadmap &amp; 12 customer chats...</text>
+      <rect x="50" y="1162" width="84" height="20" rx="5" fill="#161D2E" stroke="#263147" stroke-width="1"/>
+      <text x="92" y="1175" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9" fill="#CBD5E1" text-anchor="middle">Review metrics</text>
+      <rect x="142" y="1162" width="92" height="20" rx="5" fill="#161D2E" stroke="#263147" stroke-width="1"/>
+      <text x="188" y="1175" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9" fill="#CBD5E1" text-anchor="middle">Update roadmap</text>
+    </g>
+
+    <!-- Card 2: Automation -->
+    <g id="Feature-Card-2">
+      <rect x="20" y="1224" width="350" height="196" rx="14" fill="#111623" stroke="#1E293B" stroke-width="1"/>
+      <text x="38" y="1248" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9" font-weight="700" fill="#818CF8" letter-spacing="1">02 · AUTOMATION</text>
+      <text x="38" y="1272" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF">Let the busywork go.</text>
+      <text x="38" y="1292" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="400" fill="#94A3B8">Build powerful workflows. Set the destination.</text>
+      <!-- Mini Workflow Rows -->
+      <rect x="38" y="1308" width="314" height="28" rx="6" fill="#0B0F18" stroke="#1E293B" stroke-width="1"/>
+      <circle cx="52" cy="1322" r="4" fill="#6366F1"/>
+      <text x="64" y="1326" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" fill="#E2E8F0">New feedback collected</text>
+      <text x="340" y="1325" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9" fill="#64748B" text-anchor="end">Trigger</text>
+
+      <rect x="38" y="1342" width="314" height="28" rx="6" fill="#0B0F18" stroke="#1E293B" stroke-width="1"/>
+      <circle cx="52" cy="1356" r="4" fill="#818CF8"/>
+      <text x="64" y="1360" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" fill="#E2E8F0">Summarize with Nova AI</text>
+      <text x="340" y="1359" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9" fill="#818CF8" text-anchor="end">Action</text>
+
+      <rect x="38" y="1376" width="314" height="28" rx="6" fill="#0B0F18" stroke="#1E293B" stroke-width="1"/>
+      <circle cx="52" cy="1390" r="4" fill="#34D399"/>
+      <text x="64" y="1394" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" fill="#E2E8F0">Share with product team</text>
+      <text x="340" y="1393" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9" fill="#34D399" text-anchor="end">Synced</text>
+    </g>
+
+    <!-- Card 3: Knowledge -->
+    <g id="Feature-Card-3">
+      <rect x="20" y="1436" width="350" height="196" rx="14" fill="#111623" stroke="#1E293B" stroke-width="1"/>
+      <text x="38" y="1460" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9" font-weight="700" fill="#818CF8" letter-spacing="1">03 · KNOWLEDGE</text>
+      <text x="38" y="1484" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF">Every answer. One place.</text>
+      <text x="38" y="1504" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="400" fill="#94A3B8">Find anything in your team's knowledge base.</text>
+      <!-- Search Input + Docs -->
+      <rect x="38" y="1520" width="314" height="30" rx="8" fill="#0B0F18" stroke="#263147" stroke-width="1"/>
+      <circle cx="54" cy="1534" r="4.5" stroke="#64748B" stroke-width="1.3" fill="none"/>
+      <line x1="57.5" y1="1537.5" x2="60.5" y2="1540.5" stroke="#64748B" stroke-width="1.3" stroke-linecap="round"/>
+      <text x="68" y="1539" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" fill="#64748B">Ask anything about your workspace...</text>
+
+      <rect x="38" y="1558" width="314" height="28" rx="6" fill="#0B0F18" stroke="#1E293B" stroke-width="1"/>
+      <rect x="48" y="1565" width="14" height="14" rx="3" fill="#6366F1" fill-opacity="0.25"/>
+      <line x1="51.5" y1="1570" x2="58.5" y2="1570" stroke="#A5B4FC" stroke-width="1.2" stroke-linecap="round"/>
+      <line x1="51.5" y1="1574" x2="56.5" y2="1574" stroke="#A5B4FC" stroke-width="1.2" stroke-linecap="round"/>
+      <text x="70" y="1576" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="500" fill="#E2E8F0">Q3 Product Strategy</text>
+
+      <rect x="38" y="1590" width="314" height="28" rx="6" fill="#0B0F18" stroke="#1E293B" stroke-width="1"/>
+      <rect x="48" y="1597" width="14" height="14" rx="3" fill="#38BDF8" fill-opacity="0.25"/>
+      <circle cx="55" cy="1604" r="3" stroke="#38BDF8" stroke-width="1.2" fill="none"/>
+      <text x="70" y="1608" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="500" fill="#E2E8F0">Brand Guidelines</text>
+    </g>
+
+    <!-- Card 4: Collaboration -->
+    <g id="Feature-Card-4">
+      <rect x="20" y="1648" width="350" height="186" rx="14" fill="#111623" stroke="#1E293B" stroke-width="1"/>
+      <text x="38" y="1672" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9" font-weight="700" fill="#818CF8" letter-spacing="1">04 · COLLABORATION</text>
+      <text x="38" y="1696" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF">Great minds. In sync.</text>
+      <text x="38" y="1716" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="400" fill="#94A3B8">Turn "what if" into "what's next." Together.</text>
+      <!-- Kanban Preview -->
+      <rect x="38" y="1732" width="314" height="84" rx="10" fill="#0B0F18" stroke="#1E293B" stroke-width="1"/>
+      <text x="50" y="1749" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9" font-weight="600" fill="#E2E8F0">Website launch</text>
+      <text x="340" y="1749" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9" font-weight="600" fill="#34D399" text-anchor="end">3 teammates live</text>
+
+      <rect x="50" y="1760" width="140" height="44" rx="6" fill="#141A29" stroke="#1E293B" stroke-width="1"/>
+      <text x="58" y="1775" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9" font-weight="600" fill="#F8FAFC">Polish launch copy</text>
+      <text x="58" y="1792" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="8" font-weight="600" fill="#818CF8">● TODO</text>
+
+      <rect x="200" y="1760" width="140" height="44" rx="6" fill="#141A29" stroke="#1E293B" stroke-width="1"/>
+      <text x="208" y="1775" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9" font-weight="600" fill="#F8FAFC">Design system v2</text>
+      <text x="208" y="1792" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="8" font-weight="600" fill="#34D399">● DONE</text>
+    </g>
+  </g>
+
+  <!-- 6. TESTIMONIAL & METRIC CARD -->
+  <g id="Testimonial-Section">
+    <rect x="20" y="1858" width="350" height="248" rx="16" fill="#111623" stroke="#1E293B" stroke-width="1"/>
+    <text x="38" y="1888" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" fill="#818CF8" letter-spacing="2">★★★★★</text>
+    <text x="38" y="1916" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="16" font-weight="600" fill="#F8FAFC">“Nova gave our team something no</text>
+    <text x="38" y="1938" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="16" font-weight="600" fill="#F8FAFC">other tool could: the space to do</text>
+    <text x="38" y="1960" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="16" font-weight="600" fill="#F8FAFC">our best work.”</text>
+
+    <text x="38" y="1988" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#FFFFFF">Sarah Chen</text>
+    <text x="38" y="2004" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="400" fill="#64748B">Co-founder &amp; CEO, Layers</text>
+
+    <line x1="38" y1="2024" x2="352" y2="2024" stroke="#1E293B" stroke-width="1"/>
+
+    <text x="38" y="2050" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#94A3B8">Layers</text>
+    <text x="38" y="2082" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">32 hours</text>
+    <text x="150" y="2080" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#64748B">saved weekly</text>
+    <text x="352" y="2080" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#818CF8" text-anchor="end">Read story →</text>
+  </g>
+
+  <!-- 7. FINAL CTA BANNER -->
+  <g id="Final-CTA-Banner">
+    <rect x="20" y="2130" width="350" height="236" rx="16" fill="url(#ctaBannerBg)" stroke="#312E81" stroke-width="1"/>
+    <text x="195" y="2168" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9" font-weight="700" fill="#A5B4FC" text-anchor="middle" letter-spacing="1.2">YOUR NEXT CHAPTER STARTS HERE</text>
+    <text x="195" y="2204" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="-0.5">Less busy. More brilliant.</text>
+    <text x="195" y="2232" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="400" fill="#CBD5E1" text-anchor="middle">Join ambitious teams making more room</text>
+    <text x="195" y="2250" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="400" fill="#CBD5E1" text-anchor="middle">for the work that matters.</text>
+
+    <rect x="65" y="2274" width="260" height="44" rx="10" fill="url(#primaryBtn)"/>
+    <text x="195" y="2301" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">Get started for free  →</text>
+
+    <text x="195" y="2342" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" fill="#94A3B8" text-anchor="middle">No credit card required · 14-day free trial</text>
+  </g>
+
+  <!-- 8. COMPACT MOBILE FOOTER -->
+  <g id="Footer">
+    <line x1="0" y1="2394" x2="390" y2="2394" stroke="#1E293B" stroke-width="1"/>
+    <g transform="translate(20, 2422)">
+      <path d="M8 0L10 6L16 8L10 10L8 16L6 10L0 8L6 6L8 0Z" fill="#FFFFFF"/>
+      <text x="23" y="13" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">nova.ai</text>
+    </g>
+    <text x="20" y="2458" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" fill="#64748B">A little intelligence. A lot more possibility.</text>
+
+    <!-- 3 Footer Link Columns -->
+    <text x="20" y="2496" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#FFFFFF">Product</text>
+    <text x="20" y="2518" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#64748B">Features</text>
+    <text x="20" y="2538" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#64748B">Integrations</text>
+    <text x="20" y="2558" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#64748B">Pricing</text>
+    <text x="20" y="2578" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#64748B">Changelog</text>
+
+    <text x="145" y="2496" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#FFFFFF">Resources</text>
+    <text x="145" y="2518" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#64748B">Documentation</text>
+    <text x="145" y="2538" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#64748B">Customer stories</text>
+    <text x="145" y="2558" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#64748B">Community</text>
+    <text x="145" y="2578" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#64748B">Help center</text>
+
+    <text x="275" y="2496" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#FFFFFF">Company</text>
+    <text x="275" y="2518" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#64748B">About</text>
+    <text x="275" y="2538" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#64748B">Careers</text>
+    <text x="275" y="2558" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#64748B">Contact</text>
+
+    <line x1="20" y1="2612" x2="370" y2="2612" stroke="#1E293B" stroke-width="1"/>
+    <text x="20" y="2640" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" fill="#475569">© 2026 Nova AI, Inc. All rights reserved.</text>
+    <text x="370" y="2640" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" fill="#475569" text-anchor="end">Privacy · Terms</text>
+  </g>
+</svg>
